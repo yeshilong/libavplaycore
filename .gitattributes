@@ -1,0 +1,21 @@
+# Normalise everything to LF in the repository; the sources are consumed by
+# MinGW, MSVC and Linux/macOS toolchains, all of which handle LF fine.
+* text=auto eol=lf
+
+# Visual Studio project files want CRLF, and MSBuild is picky about it
+*.sln       text eol=crlf
+*.vcxproj   text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.bat       text eol=crlf
+*.cmd       text eol=crlf
+
+# Binary assets - never touch the line endings
+*.ttf    binary
+*.png    binary
+*.jpg    binary
+*.ico    binary
+*.dll    binary
+*.lib    binary
+*.a      binary
+*.exe    binary
+*.pdb    binary
