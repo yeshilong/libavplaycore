@@ -6,6 +6,13 @@
 
 A C++ audio/video playback core for FFmpeg, packaged as a dynamic library. The core depends on nothing but C++11 and FFmpeg. It hands **decoded frames** to the upper layer through callbacks.
 
+<p align="center">
+  <img src="docs/screenshot.jpg" width="820"
+       alt="The QAVPlayer sample window: video area on top, seek bar, transport controls and audio spectrum below">
+</p>
+
+*The bundled `QAVPlayer` sample: seek bar, transport controls, live audio spectrum and a fullscreen toggle.*
+
 ## Features
 
 - **Three-stage pipeline**: packet reading / decoding / output each run on their own thread,
