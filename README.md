@@ -11,7 +11,7 @@ A C++ audio/video playback core for FFmpeg, packaged as a dynamic library. The c
        alt="The QAVPlayer sample window: video area on top, seek bar, transport controls and audio spectrum below">
 </p>
 
-*The bundled `QAVPlayer` sample: seek bar, transport controls, live audio spectrum and a fullscreen toggle.*
+*The bundled `QAVPlayer` sample: seek bar, transport controls, live audio spectrum .*
 
 ## Features
 
