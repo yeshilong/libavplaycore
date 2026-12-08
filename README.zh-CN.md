@@ -191,7 +191,6 @@ core.setLogHandler([](const char *utf8Msg) {
 如果调用者需要FFMPEG的原始 `AVFrame` 时（转码、抓图、自渲染），需自行包含FFMPEG相关头文件：
 
 ```cpp
-const AVFrame *raw = frm.avFrame();   // 借用，零拷贝，不要 free / unref
 AVFrame       *own = frm.takeFrame(); // 取走，用完自己 av_frame_free
 ```
 
