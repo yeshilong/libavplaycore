@@ -201,7 +201,6 @@ If you need FFmpeg's raw `AVFrame` (transcoding, snapshots, custom rendering), i
 headers yourself:
 
 ```cpp
-const AVFrame *raw = frm.avFrame();   // borrowed, zero-copy, do not free / unref
 AVFrame       *own = frm.takeFrame(); // takes it over; you av_frame_free it
 ```
 
